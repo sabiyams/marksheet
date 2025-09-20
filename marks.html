@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Marksheet Generator</title>
+    </head>
+    <link rel="stylesheet" href="marks.css">
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Java Marksheet Generator</h1>
+            <p>Enter student details and marks to generate a colorful marksheet</p>
+        </div>
+        
+        <div class="content">
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="rollNumber">Roll Number</label>
+                    <input type="text" id="rollNumber" placeholder="Enter Roll Number">
+                </div>
+                <div class="form-group">
+                    <label for="name">Student Name</label>
+                    <input type="text" id="name" placeholder="Enter Student Name">
+                </div>
+                
+                <h3>Enter Marks (0-100)</h3>
+                
+                <div class="subject-inputs">
+                    <div class="form-group">
+                        <label for="hindi">Hindi Marks</label>
+                        <input type="number" id="hindi" min="0" max="100" placeholder="Enter Hindi Marks">
+                    </div>
+                    <div class="form-group">
+                        <label for="english">English Marks</label>
+                        <input type="number" id="english" min="0" max="100" placeholder="Enter English Marks">
+                    </div>
+                    <div class="form-group">
+                        <label for="maths">Maths Marks</label>
+                        <input type="number" id="maths" min="0" max="100" placeholder="Enter Maths Marks">
+                    </div>
+                    <div class="form-group">
+                        <label for="science">Science Marks</label>
+                        <input type="number" id="science" min="0" max="100" placeholder="Enter Science Marks">
+                    </div>
+                    <div class="form-group">
+                        <label for="social">Social Studies Marks</label>
+                        <input type="number" id="social" min="0" max="100" placeholder="Enter Social Studies Marks">
+                    </div>
+                    <div class="form-group">
+                        <label for="computer">Computer Marks</label>
+                        <input type="number" id="computer" min="0" max="100" placeholder="Enter Computer Marks">
+                    </div>
+                </div>
+                
+                <button onclick="generateMarksheet()">Generate Marksheet</button>
+            </div>
+            
+            <div class="output-section" id="outputSection">
+                <h2>Generated Marksheet</h2>
+                
+                <div class="marksheet">
+                    <div class="marksheet-header">
+                        <h2>School of Excellence</h2>
+                        <h3>Academic Year 2025-2026</h3>
+                    </div>
+                    
+                    <div class="student-info">
+                        <div><strong>Roll Number:</strong> <span id="outRollNo">12345678</span></div>
+                        <div><strong>Student Name:</strong> <span id="outName">John Doe</span></div>
+                    </div>
+                    
+                    <table class="marks-grid">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Marks Obtained</th>
+                                <th>Maximum Marks</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Hindi</td>
+                                <td id="outHindi">85</td>
+                                <td>100</td>
+                                <td id="statusHindi">Pass</td>
+                            </tr>
+                            <tr>
+                                <td>English</td>
+                                <td id="outEnglish">92</td>
+                                <td>100</td>
+                                <td id="statusEnglish">Pass</td>
+                            </tr>
+                            <tr>
+                                <td>Maths</td>
+                                <td id="outMaths">78</td>
+                                <td>100</td>
+                                <td id="statusMaths">Pass</td>
+                            </tr>
+                            <tr>
+                                <td>Science</td>
+                                <td id="outScience">88</td>
+                                <td>100</td>
+                                <td id="statusScience">Pass</td>
+                            </tr>
+                            <tr>
+                                <td>Social Studies</td>
+                                <td id="outSocial">76</td>
+                                <td>100</td>
+                                <td id="statusSocial">Pass</td>
+                            </tr>
+                            <tr>
+                                <td>Computer</td>
+                                <td id="outComputer">90</td>
+                                <td>100</td>
+                                <td id="statusComputer">Pass</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <div class="summary">
+                        <div><strong>Total Marks:</strong> <span id="totalMarks">509</span>/600</div>
+                        <div><strong>Percentage:</strong> <span id="percentage">84.83</span>%</div>
+                        <div><strong>Grade:</strong> <span id="grade">A</span></div>
+                    </div>
+                    
+                    <div class="message" id="message">
+                        CONGRATULATIONS! YOU PASSED!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grading-table">
+                <h3>Grading System</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Percentage</th>
+                            <th>Grade</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>90% - 100%</td>
+                            <td>A+</td>
+                            <td>Outstanding</td>
+                        </tr>
+                        <tr>
+                            <td>80% - 89%</td>
+                            <td>A</td>
+                            <td>Excellent</td>
+                        </tr>
+                        <tr>
+                            <td>70% - 79%</td>
+                            <td>B+</td>
+                            <td>Very Good</td>
+                        </tr>
+                        <tr>
+                            <td>60% - 69%</td>
+                            <td>B</td>
+                            <td>Good</td>
+                        </tr>
+                        <tr>
+                            <td>50% - 59%</td>
+                            <td>C</td>
+                            <td>Average</td>
+                        </tr>
+                        <tr>
+                            <td>40% - 49%</td>
+                            <td>D</td>
+                            <td>Below Average</td>
+                        </tr>
+                        <tr>
+                            <td>Below 40%</td>
+                            <td>F</td>
+                            <td>Fail</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="marks.js"></script>
+</body>
+</html>

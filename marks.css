@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+        
+body {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+        
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    margin: 20px 0;
+}
+        
+.header {
+    background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+        
+.content {
+    padding: 30px;
+}
+        
+.input-section {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+        
+.form-group {
+    margin-bottom: 20px;
+}
+        
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+        
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+        
+input:focus {
+    border-color: #4ca1af;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(76, 161, 175, 0.2);
+}
+        
+button {
+    background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+}
+        
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+        
+.output-section {
+    display: none;
+    margin-top: 30px;
+}
+        
+.marksheet {
+    border: 2px solid #2c3e50;
+    border-radius: 12px;
+    overflow: hidden;
+}
+        
+.marksheet-header {
+    background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+        
+.student-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #e9ecef;
+    font-size: 18px;
+}
+        
+.marks-grid {
+    width: 100%;
+    border-collapse: collapse;
+}
+        
+.marks-grid th {
+    background: #4ca1af;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+        
+.marks-grid td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+    font-size: 17px;
+}
+        
+.subject-fail {
+    background-color: #ffcccc;
+    color: #dc3545;
+    font-weight: bold;
+}
+        
+.summary {
+    background: #e9ecef;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 600;
+}
+        
+.message {
+    text-align: center;
+    padding: 25px;
+    font-size: 26px;
+    font-weight: bold;
+}
+        
+.pass {
+    background: #d4edda;
+    color: #155724;
+}
+        
+.fail {
+    background: #f8d7da;
+    color: #721c24;
+}
+        
+.grading-table {
+    margin-top: 30px;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+}
+        
+.grading-table h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+        
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+        
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+}
+        
+table th {
+    background: #4ca1af;
+    color: white;
+}
+        
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+        
+h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+        
+h3 {
+    color: #2c3e50;
+    margin: 25px 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #4ca1af;
+}
+        
+.subject-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+        
+@media (max-width: 768px) {
+    .subject-inputs {
+        grid-template-columns: 1fr;
+    }
+            
+    .student-info, .summary {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
